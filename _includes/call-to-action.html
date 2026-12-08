@@ -1,12 +1,27 @@
-<section class="bg-primary" id="about">
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-8 col-lg-offset-2 text-center">
-                <h2 class="section-heading">About Me</h2>
-                <hr class="light">
-                <p class="text-faded">Welcome to my portfolio! I specialize in providing data-driven solutions to empower businesses, with expertise in e-commerce, strategic decision-making, and professional career coaching. My services are designed to help companies make informed decisions, optimize their operations, and achieve their goals. Additionally, I offer career coaching for students and graduates, helping them navigate their professional journeys with confidence and success. Explore my site to see how I can help you achieve your objectives.</p>
-                <!--<a href="#" class="btn btn-default btn-xl">Get Started!</a>-->
-            </div>
-        </div>
+<section class="band" id="about" aria-labelledby="about-title">
+  <div class="wrap section">
+    <div class="about-layout">
+      <div class="about-intro">
+        <h2 id="about-title">About me</h2>
+        <p>I started in drilling operations, where spotting an anomaly early could change what a team did next. That experience shaped how I approached forecasting at Samsung, product adoption in The Home Depot’s Pro business, and now mobile commerce.</p>
+        <p>As Lead Data Analyst for App Analytics at The Home Depot, I lead measurement for app performance and feature adoption, mentor analysts, and build workflows that automate recurring analysis.</p>
+        {% include aside.html %}
+      </div>
     </div>
+    <div class="career">
+      <h3 id="career-title">Career timeline</h3>
+      <ol class="career-timeline" aria-labelledby="career-title">
+        {% for entry in site.data.experience %}
+        <li id="career-{{ entry.id }}"{% if entry.education %} class="career-education"{% endif %}>
+          <div class="career-entry">
+            <p class="career-period">{{ entry.period }}</p>
+            <h4>{{ entry.role }}</h4>
+            <p class="career-role">{{ entry.organization }}</p>
+            <p>{{ entry.contribution }}</p>
+          </div>
+        </li>
+        {% endfor %}
+      </ol>
+    </div>
+  </div>
 </section>

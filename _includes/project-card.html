@@ -1,0 +1,10 @@
+{% assign project = include.project %}
+<article class="project">
+  <img src="{{ project.image }}" alt="" loading="lazy">
+  <div class="project-body">
+    <p class="eyebrow">{{ project.category }}</p>
+    <h3>{{ project.title }}</h3>
+    <p>{{ project.summary }}</p>
+    <a href=".{{ project.url }}">Read case study<span class="sr-only"> for {{ project.title }}</span> <span aria-hidden="true">→</span></a>
+  </div>
+</article>

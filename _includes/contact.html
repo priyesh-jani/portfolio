@@ -1,56 +1,24 @@
-<section id="contact">
-    <div class="container">
-        <div class="row">
-            <!-- Heading Section -->
-            <div class="col-lg-12 text-center">
-                <h2 class="section-heading">Let's Get In Touch!</h2>
-                <hr class="primary">
-                <p>Ready to make your vision a reality or need coaching? Fill out the form below or reach out via the platforms!</p>
-            </div>
-        </div>
-        <div class="row">
-            <!-- Contact Form -->
-            <div class="col-lg-12">
-                <h2 class="text-center font-weight-bold"></h2>
-                <form id="contact-form" action="https://formspree.io/f/xanwqqee" method="POST" style="display: flex; flex-direction: column; align-items: center;">
-                    <div class="form-group" style="margin-bottom: 15px;">
-                        <label for="name">Name:</label>
-                        <input type="text" id="name" name="name" class="form-control" required>
-                    </div>
-                    <div class="form-group" style="margin-bottom: 15px;">
-                        <label for="number">Phone Number:</label>
-                        <input type="tel" id="number" name="number" class="form-control" required>
-                    </div>
-                    <div class="form-group" style="margin-bottom: 15px;">
-                        <label for="email">Email:</label>
-                        <input type="email" id="email" name="email" class="form-control" required>
-                    </div>
-                    <div class="form-group" style="margin-top: 15px;">
-                        <input type="submit" class="btn btn-primary" value="Submit" style="padding: 10px 20px;">
-                    </div>
-                </form>
-            </div>
-        </div>
-        <div class="row" style="margin-top: 40px;">
-            <!-- Social Media Links -->
-            <div class="col-lg-12 text-center">
-                <a href="https://www.linkedin.com/in/priyesh-jani/" class="social-icon" style="margin: 0 6px; display: inline-block; text-decoration: none; font-size: 6px;">
-                    <i class="fa fa-linkedin fa-1x" style="color: #333;"></i>
-                </a>
-                <a href="mailto:priyeshjani5@gmail.com" class="social-icon" style="margin: 0 6px; display: inline-block; text-decoration: none; font-size: 6px;">
-                    <i class="fa fa-envelope-o fa-1x" style="color: #333;"></i>
-                </a>
-                <a href="https://github.com/priyesh-jani" class="social-icon" style="margin: 0 6px; display: inline-block; text-decoration: none; font-size: 6px;">
-                    <i class="fa fa-github fa-1x" style="color: #333;"></i>
-                </a>
-            </div>
-        </div>
+<section class="band" id="contact" aria-labelledby="contact-title">
+  <div class="wrap section split">
+    <div>
+      <h2 id="contact-title">Get in touch</h2>
+      <p>Reach out about analytics roles, freelance projects, or coaching.</p>
+      <ul class="contact-links">
+        <li><a href="mailto:priyeshjani5@gmail.com">Email</a></li>
+        <li><a href="https://www.linkedin.com/in/priyesh-jani/">LinkedIn</a></li>
+        <li><a href="https://github.com/priyesh-jani">GitHub</a></li>
+      </ul>
     </div>
+    <form id="contact-form" action="https://formspree.io/f/xanwqqee" method="POST">
+      <label for="name">Name</label>
+      <input id="name" name="name" autocomplete="name" required>
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" autocomplete="email" required>
+      <label for="number">Phone (optional)</label>
+      <input type="tel" id="number" name="number" autocomplete="tel">
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="4" required></textarea>
+      <button class="button" type="submit">Send message</button>
+    </form>
+  </div>
 </section>
-
-<!-- Footer Section -->
-<footer style="bottom: 0; left: 0; width: 100%; background: #ffffff; padding: 2px 0; font-size: 2px; color: #f57c00;">
-    <div style="margin: 0; padding: 0; width: 100%;">
-        <p style="margin: 0;">© Priyesh Jani 2024. All Rights Reserved.</p>
-    </div>
-</footer>

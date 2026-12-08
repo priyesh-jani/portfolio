@@ -1,0 +1,49 @@
+- id: undergraduate
+  education: true
+  organization: Pandit Deendayal Petroleum University
+  role: Bachelor of Technology in Petroleum Engineering
+  period: 2010 – May 2014
+  contribution: Studied petroleum engineering before moving into field operations.
+
+- id: john-energy
+  organization: John Energy Ltd.
+  role: Operations Engineer
+  period: Aug 2014 – Dec 2016
+  contribution: Analyzed drilling performance and supervised teams of 20–30 personnel.
+
+- id: masters
+  education: true
+  organization: Missouri University of Science and Technology
+  role: Master of Science in Petroleum Engineering
+  period: Jan 2019
+  contribution: Researched alternative cement for sealing carbon dioxide storage wells.
+
+- id: geolog
+  organization: Geolog Americas Inc.
+  role: Data Analyst
+  period: Feb 2019 – Aug 2019
+  contribution: Used SQL and Tableau to build dashboards and analyze field operations.
+
+- id: schlumberger
+  organization: Schlumberger
+  role: Data Analyst
+  period: Sep 2019 – Oct 2021
+  contribution: Used real-time analytics and anomaly detection to support drilling decisions.
+
+- id: samsung
+  organization: Samsung Electronics America
+  role: Data Analyst / Tableau Developer
+  period: Oct 2021 – Mar 2023
+  contribution: Led demand and revenue forecasting and automated Tableau reports for sales and product launches.
+
+- id: pro-insights
+  organization: The Home Depot
+  role: Senior Data Analyst – Pro Insights
+  period: Mar 2023 – Aug 2026
+  contribution: Led B2B analytics and used adoption, engagement, and commercial impact data to inform product rollout decisions.
+
+- id: app-analytics
+  organization: The Home Depot
+  role: Lead Data Analyst – App Analytics
+  period: Aug 2026 – Present
+  contribution: Lead mobile commerce measurement and executive reporting, mentor six or more analysts, and automate recurring analysis.

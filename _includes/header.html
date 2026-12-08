@@ -1,10 +1,18 @@
-<header>
-    <div class="header-content">
-        <div class="header-content-inner">
-            <h1>ADVANCED ANALYTICS & <br> <span>E-COMMERCE EXPERTISE</span></h1>
-            <hr>
-            <p>Empowering Your Business with Data-Driven Solutions, E-Commerce Expertise, and Strategic Decision-Making. Also providing Professional Career Coaching for Students and Graduates.</p>
-            <a href="#about" class="btn btn-primary btn-xl page-scroll">Find Out More</a>
-        </div>
+{% assign lead = site.projects | sort: 'order' | first %}
+<header class="hero">
+  <div class="wrap hero-layout">
+    <div>
+      <p class="eyebrow">Priyesh Jani / E-commerce analytics</p>
+      <h1>Understand where customers <span>drop off.</span></h1>
+      <p class="hero-summary">I help e-commerce teams analyze customer journeys, find friction in conversion funnels, and decide what to improve next.</p>
+      <div class="actions">
+        <a class="button" href="#portfolio">View case studies</a>
+        {% include aside.html %}
+      </div>
     </div>
+    <a class="hero-project" href=".{{ lead.url }}">
+      <img src="{{ lead.image }}" alt="">
+      <span><span class="eyebrow">Featured case study</span><strong>{{ lead.title }} <span aria-hidden="true">↗</span></strong></span>
+    </a>
+  </div>
 </header>

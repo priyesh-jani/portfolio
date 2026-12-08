@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+{% assign site_root = './' %}
+{% if page.collection == 'projects' %}{% assign site_root = '../' %}{% endif %}
+{% include head.html root=site_root %}
+<body id="page-top">
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WNVFVHH7"
+    height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>
+  {% include nav.html root=site_root %}
+  <main id="content" tabindex="-1">
+    {{ content }}
+  </main>
+  <footer class="wrap site-footer">© Priyesh Jani</footer>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NK0602BEGN"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-NK0602BEGN');
+  </script>
+</body>
+</html>
